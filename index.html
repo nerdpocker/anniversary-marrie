@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>my dearest khaizan</title>
+<title>happy anniversary, Adik Sayang🤍</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -104,7 +104,7 @@ footer.tiny{margin-top:40px;font-size:11.5px;color:rgba(54,35,39,.4)}
 <div id="app">
 
   <section id="view-landing" class="view is-active dormant">
-    <h1 class="landing-title">Happy Mensiversary<br><em>Khaizan</em> ♥</h1>
+    <h1 class="landing-title">Happy Mensiversary<br><em>Marrie</em> ♥</h1>
     <p class="landing-sub">I hope this love stays through every high and low, and that we’ll always find our way back to each other</p>
     <div class="switch-wrap">
       <button class="love-switch" id="loveSwitch" role="switch" aria-checked="false" aria-label="Nyalakan love mode">
@@ -143,7 +143,7 @@ footer.tiny{margin-top:40px;font-size:11.5px;color:rgba(54,35,39,.4)}
         <div class="desk-item-sub">Our Anthems</div>
       </button>
     </div>
-    <footer class="tiny">Make with love by Alaia</footer>
+    <footer class="tiny">Make with love by Ardi</footer>
   </section>
 
   <section id="view-memories" class="view">
@@ -161,13 +161,17 @@ footer.tiny{margin-top:40px;font-size:11.5px;color:rgba(54,35,39,.4)}
       <div class="pocket"></div><div class="flap-big"></div><div class="seal-big">♥</div>
     </div>
     <div class="letter-paper" id="letterPaper">
-      <h3>For my beloved, Khaizan.</h3>
-      <p>happy 2 months, my dearest love.</p>
-      <p>two months with you, and i still feel so lucky to have you by my side. thank you for being here, for staying through the good and the difficult days, and for giving me so many little reasons to smile. i know these two months haven't always been perfect. we've had our misunderstandings, our arguments, and moments when things felt a little harder than usual, but i'm still grateful that we get to learn, grow, and understand each other along the way.</p>
-      <p>i'm sorry for the times i've hurt you, for the things i still need to work on, and for the moments when i failed to understand you properly. i don't want to be someone who only promises to change, i want to show you that i'm willing to become better, not just for us, but also for myself.</p>
-      <p>i hope you know that having you in my life means so much to me. i hope we never get tired of choosing each other, even on the days when loving each other takes a little more patience. may we have many more months to celebrate, more memories to make, and more reasons to be grateful for what we have.</p>
-      <p>i hope we last a little longer, and a little longer after that. thank you for being my favorite person and my sweetest place to come home to. i love you, always. happy two months, kak. ♡</p>
-      <div class="letter-sign">With all my love, Alaia</div>
+      <h3>For my beloved, Marrie.</h3>
+      
+      <p>Happy Anniversary, my love 🤍</p>
+      <p>Today is December 15th, and it’s one of my most special days of the year. A year ago, I didn’t know that one person could change the way I see everything. But then you came into my life, and somehow, everything started to feel softer, warmer, and brighter.</p>
+      <p>Thank you for every morning that felt better because of you. Thank you for every late-night talk, every silly laugh, and every little moment that you probably didn’t even realize meant the world to me. You’ve been my comfort on the hard days and my happiest reason on the good ones.</p>
+      <p>Selama setahun sama kamu, aku ngerasa jadi yang paling paling bahagia. You make ordinary days feel like something worth remembering. And honestly, if I could choose again, I’d still choose you. Every single time, in every lifetime.</p>
+      <p>I never thought I could love someone this deeply. You are my home, my peace, and my favorite person to talk to about everything and nothing at all.</p>
+      <p>Dan sayang, I’m so sorry for this whole year. Maaf ya udah sering bikin kamu kesel, sering marah-marah, dan suka tiba-tiba hilang pas kamu butuh aku. You deserved better than that, and I know it. Thank you for staying anyway, dan aku janji bakal terus berusaha jadi lebih baik buat kamu. 🤍</p>
+      <p>Aku cinta adik, marrie, so much. I love you, today and always. 🤍🫶🏻</p>
+      
+      <div class="letter-sign">With all my love, Ardi</div>
     </div>
   </section>
 
@@ -242,9 +246,9 @@ footer.tiny{margin-top:40px;font-size:11.5px;color:rgba(54,35,39,.4)}
   });
 
 /* PASSWORD */
-  function tryUnlock(){
+function tryUnlock(){
     var parts = dateInput.value.split('-');
-    if(parts.length === 3 && Number(parts[1]) === 10 && Number(parts[2]) === 15){
+    if(parts.length === 3 && Number(parts[0]) === 2025 && Number(parts[1]) === 12 && Number(parts[2]) === 15){
       gateError.textContent = '';
       buildMemories();
       buildPlaylist();
@@ -260,12 +264,14 @@ footer.tiny{margin-top:40px;font-size:11.5px;color:rgba(54,35,39,.4)}
   dateInput.addEventListener('keydown', function(e){ if(e.key === 'Enter') tryUnlock(); });
 
   /* MEMORIES (urut dari foto 1) */
-  var memoriesData = [
-    { image:'photo1.jpg', angle:-7, caption:'♥' },
-    { image:'photo2.jpg', angle:5,  caption:'♥' },
-    { image:'photo3.jpg', angle:-3, caption:'♥' },
-    { image:'photo4.jpg', angle:8,  caption:'♥' },
-  ];
+var memoriesData = [
+  { image:'photo1.jpg', angle:-7, caption:'♥' },
+  { image:'photo2.jpg', angle:5,  caption:'♥' },
+  { image:'photo3.jpg', angle:-3, caption:'♥' },
+  { image:'photo4.jpg', angle:8,  caption:'♥' },
+  { image:'photo5.jpg', angle:-5, caption:'♥' },
+  { image:'photo6.jpg', angle:4,  caption:'♥' },
+];
   var stackBuilt = false;
 
   function buildMemories(){
@@ -310,9 +316,11 @@ footer.tiny{margin-top:40px;font-size:11.5px;color:rgba(54,35,39,.4)}
 
   /* PLAYLIST */
 var tracks = [
-  { id:'2VMhO32IsyhshnUoKhjCBE', label:'you!' },
-  { id:'557XVqKgnYAxvvyczr2zDg', label:'THANK YOU 4 LOVIN’ ME' },
-  { id:'2AeYWbrBhPso6Z0vjQQc8b', label:'A Piece of You' }
+  { id:'2AeYWbrBhPso6Z0vjQQc8b', label:'A Piece of You' },
+  { id:'7BqBn9nzAq8spo5e7cZ0dJ', label:'Just the Way You Are' },
+  { id:'5y2ijHECwFYWqcAHKTZgzD', label:'Risk It All' },
+  { id:'407LgLkk1uM3wMO6jVRe0a', label:'honeybee' },
+  { id:'3YNgwTnvbIyjHOHS5oHJbj', label:'Selamat Pagi, Malam' }
 ];
   var playlistBuilt = false;
 
